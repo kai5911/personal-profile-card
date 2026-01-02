@@ -69,7 +69,7 @@ body {
   padding: 12px;
 }
 
-.tech-stack {
+.tech-stack-sect {
   text-align: center;
   color: #f8f9fa;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
@@ -105,4 +105,20 @@ footer.footer {
 footer {
   background-color: gray;
   padding: 10px 0;  
+}
+
+.social-links {
+  text-align: center;
+  margin-top: 75px;
+}
+
+.social-link {
+  color: #f8f9fa;
+  margin: 0 15px;
+  font-size: 24px;
+  text-decoration: none;
+}
+
+.social-link:hover {
+  color: mediumslateblue;
 }
