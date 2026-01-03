@@ -19,12 +19,12 @@ h1 {
 .name {
   font-size: 50px;
   text-transform: uppercase;
-  background-image: url(vinland.jpg);
+  background-image: url(Screenshot\ 2025-04-23\ 100023.png);
   background-clip: text;
   -webkit-background-clip: text;
   color: transparent;
   background-size: 300% 300%;
-  background: animate 5s ease infinite;
+  animation: animate 5s ease infinite;
 }
 
 @keyframes animate {
@@ -84,7 +84,47 @@ body {
 
 .stacknya {
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  align-items: center;
+  margin: 0 15px;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
 }
+
+.stacknya a.HTML5:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s;
+}
+
+
+.stacknya a.CSS3:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s;
+}
+
+.stacknya a.JavaScript:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s;
+}
+.stacknya a.ReactJS:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s;
+}
+.stacknya a.NodeJS:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s;
+}
+.stacknya a.Git:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s;
+}
+
+.HTML5:hover i { color: #e34f26; }
+.CSS3:hover i { color: #1572b6; }
+.JavaScript:hover i { color: #f7df1e; }
+.ReactJS:hover i { color: #61dafb; }
+.NodeJS:hover i { color: #339933; }
+.Git:hover i { color: #f05032; }
 
 .tech-tag {
   padding: 25px;
@@ -106,19 +146,97 @@ footer {
   background-color: gray;
   padding: 10px 0;  
 }
-
 .social-links {
   text-align: center;
   margin-top: 75px;
 }
 
-.social-link {
+.social-link .linkedin {
   color: #f8f9fa;
   margin: 0 15px;
   font-size: 24px;
   text-decoration: none;
 }
 
-.social-link:hover {
-  color: mediumslateblue;
+.social-link .github {
+  color: #f8f9fa;
+  margin: 0 15px;
+  font-size: 24px;
+  text-decoration: none;
+}
+
+.social-link .instagram {
+  color: #f8f9fa;
+  margin: 0 15px;
+  font-size: 24px;
+  text-decoration: none;
+}
+
+.social-link .email {
+  color: #f8f9fa;
+  margin: 0 15px;
+  font-size: 24px;
+  text-decoration: none;
+}
+
+.social-link a.linkedin:hover i { color: #0e76a8; }
+.social-link a.github:hover i { color: #333; } 
+.social-link a.instagram:hover i { color: #e1306c; }
+.social-link a.email:hover i { color: #d44638; }
+
+@media (max-width: 768px) {
+  .foto {
+    width: 160px;
+    height: 160px;
+  }
+  
+  .name {
+    font-size: 32px;
+  }
+  
+  h2 {
+    font-size: 18px;
+  }
+  
+  .kata-kata {
+    width: 90%;
+    padding: 15px;
+    margin: 20px auto;
+  }
+  
+  .kata {
+    font-size: 16px;
+  }
+  
+  .stacknya {
+    gap: 25px;
+  }
+  
+  .social-link {
+    gap: 20px;
+  }
+  
+  .social-link a {
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+  }
+  
+  .ono {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .name {
+    font-size: 28px;
+  }
+  
+  .stacknya {
+    gap: 15px;
+  }
+  
+  .social-link {
+    gap: 15px;
+  }
 }
